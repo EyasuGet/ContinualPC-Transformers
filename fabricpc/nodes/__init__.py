@@ -63,4 +63,5 @@ __all__ = [
     "PatchEmbeddingNode",
     "LearnedPositionEmbeddingNode",
     "interpolate_position_embeddings",
+    "VitMhaNode",
 ]

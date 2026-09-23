@@ -65,4 +65,5 @@ __all__ = [
     "interpolate_position_embeddings",
     "VitMhaNode",
     "VitMlp1Node",
+    "VitMlp2Node",
 ]
